@@ -26,6 +26,8 @@ Expo SDK 58 · React Native · TypeScript · Expo Router · Reanimated · react-
 
 ## Run it
 
+You need [Node.js](https://nodejs.org) 20 or newer, and the Expo Go app on your phone.
+
 ```bash
 npm install
 npx expo start
