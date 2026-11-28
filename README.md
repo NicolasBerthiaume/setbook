@@ -4,7 +4,12 @@ A clean, offline workout tracker for iPhone and Android, built with Expo and Rea
 
 Setbook is a vibecoding experiment: I designed and directed it, and built it with Claude as my coding partner. I use it for my own training at the gym.
 
-screenshots/routines.png screenshots/workout.png screenshots/progress.png screenshots/plates.png
+<p>
+  <img src="screenshots/routines.png" width="200" />
+  <img src="screenshots/workout.png" width="200" />
+  <img src="screenshots/progress.png" width="200" />
+  <img src="screenshots/plates.png" width="200" />
+</p>
 
 ## Features
 
